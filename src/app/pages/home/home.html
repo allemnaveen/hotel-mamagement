@@ -1,0 +1,24 @@
+<!-- home.component.html -->
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Welcome to Grandiose 5★ Hotel</h1>
+    <p>Book your luxurious experience today.</p>
+    <button routerLink="/login" class="glow-btn">Book Now</button>
+  </div>
+</section>
+
+<!-- Hotel Cards -->
+<section class="hotel-cards">
+  <div
+    class="hotel-card"
+    *ngFor="let hotel of hotels"
+    [routerLink]="['/hotel', hotel._id]">
+    <img [src]="hotel.image || '/assets/hotel1.jpg'" alt="{{hotel.name}}" />
+    <div class="card-body">
+      <h4>{{hotel.name}} ({{hotel.stars}}★)</h4>
+      <p>{{hotel.location}}</p>
+    </div>
+  </div>
+</section>

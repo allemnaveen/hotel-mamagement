@@ -1,0 +1,10 @@
+<div class="hotel-detail" *ngIf="hotel">
+  <div class="hotel-header">
+    <img [src]="hotel.image || 'assets/hotel.jpg'" alt="{{hotel.name}}">
+    <div class="hotel-info">
+      <h2>{{hotel.name}} ({{hotel.stars}}★)</h2>
+      <p>{{hotel.description}}</p>
+      <button class="glow-btn" (click)="bookRoom(hotel._id)">Book Now</button>
+    </div>
+  </div>
+</div>

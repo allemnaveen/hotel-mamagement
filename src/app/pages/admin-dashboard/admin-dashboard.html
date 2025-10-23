@@ -1,0 +1,28 @@
+<div class="dashboard-container">
+  <h2>Admin Dashboard</h2>
+
+  <section class="section">
+    <h3>Hotels</h3>
+    <div class="cards-container">
+      <div class="card" *ngFor="let hotel of hotels">
+        <img [src]="hotel.image || 'assets/hotel.jpg'" alt="{{hotel.name}}">
+        <div class="card-body">
+          <h4>{{hotel.name}}</h4>
+          <p>{{hotel.location}}</p>
+          <p>⭐ {{hotel.stars}}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>Bookings</h3>
+    <div class="cards-container">
+      <div class="card booking-card" *ngFor="let b of bookings">
+        <p><strong>ID:</strong> {{b._id}}</p>
+        <p><strong>Total:</strong> ${{b.totalPrice}}</p>
+        <p><strong>Room:</strong> {{b.room?.number}}</p>
+      </div>
+    </div>
+  </section>
+</div>

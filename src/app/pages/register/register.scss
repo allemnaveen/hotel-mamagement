@@ -1,0 +1,68 @@
+.form-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('/assets/register-bg.jpg') center/cover no-repeat;
+    backdrop-filter: blur(4px);
+    animation: floatBackground 12s infinite alternate ease-in-out;
+  
+    form {
+      background: rgba(255,255,255,0.2);
+      border-radius: 20px;
+      padding: 2.5rem;
+      width: 320px;
+      text-align: center;
+      box-shadow: 0 0 25px rgba(0,255,255,0.3);
+      animation: floatForm 6s ease-in-out infinite alternate;
+  
+      h2 {
+        color: #fff;
+        text-shadow: 0 0 10px #00e0ff;
+        margin-bottom: 1.5rem;
+      }
+  
+      input {
+        width: 100%;
+        margin: 0.6rem 0;
+        padding: 0.8rem;
+        border: none;
+        border-radius: 10px;
+        outline: none;
+        background: rgba(255,255,255,0.9);
+        transition: 0.3s ease;
+  
+        &:focus {
+          box-shadow: 0 0 15px #00e0ff;
+        }
+      }
+  
+      .glow-btn {
+        margin-top: 1rem;
+        padding: 0.8rem 2rem;
+        border: none;
+        border-radius: 30px;
+        background: linear-gradient(45deg, #00e0ff, #0078ff);
+        color: white;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.4s ease;
+  
+        &:hover {
+          transform: scale(1.08);
+          box-shadow: 0 0 40px #00e0ff;
+        }
+      }
+    }
+  }
+  
+  @keyframes floatForm {
+    0% { transform: translateY(0px); }
+    100% { transform: translateY(-10px); }
+  }
+  
+  @keyframes floatBackground {
+    0% { background-position: center top; }
+    100% { background-position: center bottom; }
+  }
+  

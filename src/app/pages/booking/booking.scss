@@ -1,0 +1,72 @@
+.booking-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 2rem;
+  
+    h2 {
+      margin-bottom: 1.5rem;
+      color: #333;
+    }
+  
+    .booking-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      padding: 2rem;
+      width: 300px;
+      text-align: center;
+      transition: transform 0.3s ease;
+  
+      &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+      }
+  
+      p {
+        margin: 0.5rem 0;
+        font-size: 1rem;
+        color: #555;
+      }
+  
+      .pay-btn {
+        margin-top: 1rem;
+        padding: 0.8rem 1.5rem;
+        background: linear-gradient(90deg,#ff6a00,#ee0979);
+        border: none;
+        color: white;
+        border-radius: 30px;
+        cursor: pointer;
+        transition: 0.4s all ease;
+        font-weight: 600;
+  
+        &:hover {
+          box-shadow: 0 0 30px rgba(238,9,121,0.7);
+          transform: scale(1.05);
+        }
+      }
+    }
+  }
+  
+  .loader-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+  
+    .loader {
+      border: 5px solid #f3f3f3;
+      border-top: 5px solid #ff6a00;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      animation: spin 1s linear infinite;
+    }
+  }
+  
+  @keyframes spin {
+    0% { transform: rotate(0deg);}
+    100% { transform: rotate(360deg);}
+  }
+  

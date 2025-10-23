@@ -1,0 +1,13 @@
+<div class="booking-container" *ngIf="booking">
+  <h2>Booking Summary</h2>
+  <div class="booking-card">
+    <p><strong>Room:</strong> {{booking.room.number}}</p>
+    <p><strong>Dates:</strong> {{booking.checkIn | date}} → {{booking.checkOut | date}}</p>
+    <p><strong>Total:</strong> ${{booking.totalPrice}}</p>
+    <button (click)="pay()" class="pay-btn">Pay & Download Invoice</button>
+  </div>
+</div>
+
+<div *ngIf="!booking" class="loader-container">
+  <div class="loader"></div>
+</div>
