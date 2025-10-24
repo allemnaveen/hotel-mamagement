@@ -1,0 +1,17 @@
+- name: Deploy Hotel Management App
+  hosts: backend
+  tasks:
+    - name: Stop existing backend container
+      command: docker rm -f hotel-backend || true
+
+    - name: Run backend container
+      command: docker run -d -p 3000:3000 --name hotel-backend hotel-backend
+
+- name: Deploy Frontend
+  hosts: frontend
+  tasks:
+    - name: Stop existing frontend container
+      command: docker rm -f hotel-frontend || true
+
+    - name: Run frontend container
+      command: docker run -d -p 80:80 --name hotel-frontend hotel-frontend
